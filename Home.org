@@ -6,4 +6,4 @@ Text that goes below a heading belongs to it.
 
 ** Subheading
 
-This and anything else below it belongs to [[Subheading]].
+This and anything else below it belongs to [[Subheading]]. For some reason plain links such as ~[[Subheading]]~ are exported as links to other pages rather than a heading on the same page.
